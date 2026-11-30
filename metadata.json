@@ -1,0 +1,6 @@
+{
+  "name": "AQUATILIS — The Unknown Below",
+  "description": "An immersive deep-sea exploration and marine research monograph documenting extraordinary bioluminescent organisms and unexplored ocean ecosystems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

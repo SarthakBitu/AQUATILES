@@ -1,0 +1,83 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: "Playfair Display", Georgia, serif;
+    --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: "Space Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    background-color: #03080B;
+    color: #F1EFEA;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #03080B;
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #03080B;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #122933;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #E2C07D;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.abyss-radial-glow {
+  background: radial-gradient(
+    circle at 50% 45%,
+    rgba(45, 212, 191, 0.08) 0%,
+    rgba(226, 192, 125, 0.05) 35%,
+    rgba(3, 8, 11, 0) 70%
+  );
+}
+
+.ocean-light-rays {
+  background: linear-gradient(
+    165deg,
+    rgba(45, 212, 191, 0.06) 0%,
+    rgba(226, 192, 125, 0.03) 35%,
+    transparent 65%
+  );
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
